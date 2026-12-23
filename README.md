@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Foodos
 
 Foodos is a food delivery platform prototype with three mobile-oriented portals and one desktop admin portal:
@@ -493,3 +494,6 @@ To regenerate it after editing `generate_plan_pdf.py`:
 ```powershell
 C:/Users/2000112447/AppData/Local/Programs/Python/Python311/python.exe .\generate_plan_pdf.py
 ```
+=======
+# Foodos
+>>>>>>> origin/main
